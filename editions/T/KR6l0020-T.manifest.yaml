@@ -1,0 +1,80 @@
+canonical_identifier: bkk:krp/KR6l0020/T/v1
+canonical_location: https://kanripo.org/bkk/KR6l0020/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 五事毘婆沙論
+  identifiers:
+    krp: KR6l0020
+    cbeta: T28n1555
+    cbeta_old_id: T28n1555
+    authorityid: CA0003489
+    json_key: T1555
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T28/T28n1555.xml
+    old_id: T28n1555
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6l0020_000-T.yaml, hash: 'sha256:591eb2136e36d4ecdd89d2e5cc53dacde70601e8d4f81ed936c55f12e6f5d32b'}
+  - {seq: 1, filename: KR6l0020_001-T.yaml, hash: 'sha256:a593404f7a09714bf0e3685088aead1fca1545d672db3ccf38308921e989b60b'}
+  - {seq: 2, filename: KR6l0020_002-T.yaml, hash: 'sha256:6ec14b5966ac2c643a883c110b70f874193a61212f9784df905d53928cd48a23'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6l0020_000-T.markers.yaml, hash: 'sha256:70272d88bab7e6569bb1617cb514b92e017f6e6060d284dd8f84c576583022ac'}
+  - {seq: 1, role: markers, filename: assets/KR6l0020_001-T.markers.yaml, hash: 'sha256:fbc5e0a50f31017d640604e1e239845fd258b152580c6c2432650eee9e569547'}
+  - {seq: 2, role: markers, filename: assets/KR6l0020_002-T.markers.yaml, hash: 'sha256:4ad4cb1205b0c51257a947ea9ee9f196912ee5c9f0dac49d62d11060a57e49ec'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6l0020_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3938
+  label: 五事毘婆沙論卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0020_T_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 1 分別色品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0020_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 5240
+  label: 五事毘婆沙論卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0020_T_002-mulu-1
+    span:
+    - body
+    - 1789
+    - 1789
+  label: 2 分別心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0020_T_002-mulu-2
+    span:
+    - body
+    - 3094
+    - 3094
+  label: 3 分別心所法品
+  type: mulu
+  level: 1
+hash: sha256:6ad3f0552e68ea044a56a088cc845f631a39efe80f5481cbee81595998390220

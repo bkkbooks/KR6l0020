@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6l0020/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 五事毘婆沙論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T28/T28n1555.xml
+    old_id: T28n1555
+hash: sha256:591eb2136e36d4ecdd89d2e5cc53dacde70601e8d4f81ed936c55f12e6f5d32b
